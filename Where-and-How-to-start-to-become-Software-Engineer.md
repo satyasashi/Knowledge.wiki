@@ -89,6 +89,7 @@
    - Good info on how to start contribution to any project on Github:
 	1. https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/
 	2. https://codeburst.io/a-step-by-step-guide-to-making-your-first-github-contribution-5302260a2940
+        3. https://about.gitlab.com/blog/2020/04/07/15-git-tips-improve-workflow/ (Tips on improving workflow)
 
 
 10. Machine Learning Prerequisties:
