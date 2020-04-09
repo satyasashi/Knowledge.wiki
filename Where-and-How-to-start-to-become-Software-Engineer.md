@@ -93,13 +93,17 @@
 
 10. Machine Learning Prerequisties:
     > {Basic understanding of Math, Statistics} & Programming.
+    
 
 	MATH:
 	1. Linear Algebra
 	2. Calculus
-	   Article on How Much Math is required	for ML: https://towardsdatascience.com/the-mathematics-of-machine-learning-894f046c568
+	   Article on How Much Math is required	for ML: 
+           -https://towardsdatascience.com/the-mathematics-of-machine-learning-894f046c568
+           -https://www.analyticsvidhya.com/blog/2019/10/mathematics-behind-machine-learning/
 
-	Multi-variate calculus: https://www.khanacademy.org/math/multivariable-calculus
+	3. Multi-variate calculus: 
+           -https://www.khanacademy.org/math/multivariable-calculus
 	
 	STATISTICS:
 	1. Probability
