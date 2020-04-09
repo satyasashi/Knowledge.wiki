@@ -2,7 +2,7 @@
   - A Roadmap for DEVELOPERS.
      https://roadmap.sh/
   - Always keep separate account for YouTube & General Google Searches. Irrelevant searches, Go INCOGNITO.
-  - Create a good LinkedIn profile. As you are a student, you can fill info related to your interests.
+  - Create a good LinkedIn profile. If you are a student, you can fill info related to your interests.
     Make good connections with people who seems interest to you professionally.
   - Checkout GSoC - Google Summer of Code (https://summerofcode.withgoogle.com/)
 
