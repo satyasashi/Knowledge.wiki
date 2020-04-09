@@ -1,6 +1,6 @@
 ## Preface & Tips:
   - A Roadmap for DEVELOPERS.
-     https://roadmap.sh/
+     (https://roadmap.sh/)
   - Always keep separate account for YouTube & General Google Searches. Irrelevant searches, Go INCOGNITO.
   - Create a good LinkedIn profile. If you are a student, you can fill info related to your interests.
     Make good connections with people who seems interest to you professionally.
@@ -84,7 +84,7 @@
    > Examples: Github (Version Control)
 
    - YouTube For Tutorials:
-	1. Coreschafer [https://www.youtube.com/watch?v=HVsySz-h9r4]
+	1. Coreschafer (https://www.youtube.com/watch?v=HVsySz-h9r4)
   
    - Good info on how to start contribution to any project on Github:
 	1. https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/
@@ -97,8 +97,8 @@
 
 	MATH:
         - Article on How Much Math is required	for ML
-           1. https://towardsdatascience.com/the-mathematics-of-machine-learning-894f046c568
-           2. https://www.analyticsvidhya.com/blog/2019/10/mathematics-behind-machine-learning/
+           - https://towardsdatascience.com/the-mathematics-of-machine-learning-894f046c568
+           - https://www.analyticsvidhya.com/blog/2019/10/mathematics-behind-machine-learning/
 	1. Linear Algebra
 	2. Calculus
 	3. Multi-variate calculus: 
