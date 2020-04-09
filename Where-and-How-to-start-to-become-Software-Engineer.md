@@ -96,12 +96,11 @@
     
 
 	MATH:
-	1. Linear Algebra
-	2. Calculus
         - Article on How Much Math is required	for ML
            1. https://towardsdatascience.com/the-mathematics-of-machine-learning-894f046c568
            2. https://www.analyticsvidhya.com/blog/2019/10/mathematics-behind-machine-learning/
-
+	1. Linear Algebra
+	2. Calculus
 	3. Multi-variate calculus: 
            - https://www.khanacademy.org/math/multivariable-calculus
 	
