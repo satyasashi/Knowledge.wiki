@@ -132,3 +132,8 @@
 
 
 12. For cybersecurity, let's see later when you want to explore.
+
+13. Once you are comfortable and confident enough to build a full end-to-end application, you can visit following sites to start freelancing:
+    1. https://www.freelancer.com/ (Freelancer)
+    2. https://www.upwork.com/ (Upwork)
+    3. https://www.toptal.com/ (Toptal)
