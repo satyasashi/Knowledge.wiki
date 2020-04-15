@@ -127,7 +127,8 @@
 	* “An interview with Vladimir Iglovikov, Senior Computer Vision Engineer at Lyft” by Sayak Paul https://link.medium.com/xDPwzCA0o5
 	* Guy named Jabrils (ML, Computer Vision projects, AI Drones) -https://www.youtube.com/channel/UCQALLeQPoZdZC4JNUboVEUg
 	* Watch "Life at Google" when bored.
-	* Surf LinkedIn and make new friends.
+	* Surf LinkedIn and make valuable connections.
+        * Techdevguide by Google (https://techdevguide.withgoogle.com/)
 	* Contribute or see what projects are out there which you might be interested in to contribute or start your own application.
 
 
