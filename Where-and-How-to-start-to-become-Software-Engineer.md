@@ -80,6 +80,8 @@
 	- Codingforentrepreneurs (Django)
 	- Coreschafer, Freecodcamp, Sentdex (Flask)
 
+> Best Software Development Practices: (https://opensource.com/article/17/5/30-best-practices-software-development-and-testing)
+
 9. Learn what is a Version Control System & How does Contribution work?
    > Examples: Github (Version Control)
 
