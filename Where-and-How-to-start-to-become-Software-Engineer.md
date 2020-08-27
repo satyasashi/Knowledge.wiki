@@ -124,6 +124,7 @@
 
 
 11. Some random things you have to do when you are free:
+        * Checkout (scratch.mit.edu) for all people to have fun with code.
 	* Check 3B1B site when you are free. Great person who makes great animations on Math. (https://www.3blue1brown.com/recommendations)
 	* How Software Engineering at Google works. How they work on their products. (https://www.arxiv.org/pdf/1702.01715.pdf)
 	* “An interview with Vladimir Iglovikov, Senior Computer Vision Engineer at Lyft” by Sayak Paul https://link.medium.com/xDPwzCA0o5
